@@ -26,6 +26,7 @@
           <li><a href="#contact">Kontak</a></li>
         </ul>
       </nav>
+      <button type="button" id="btn-tema" class="btn-theme">Dark Mode</button>
     </div>
   </header>
 
@@ -157,7 +158,7 @@
     <section id="contact" class="section bg-pink-soft">
       <div class="container">
         <h2 class="section-title">Kirim Pesan</h2>
-        <form class="contact-form" action="#" method="POST">
+        <form id="form-kontak" class="contact-form" action="#" method="POST">
           <div class="form-group">
             <label for="name">Nama Kamu</label>
             <input type="text" id="name" name="name" placeholder="Tulis nama kamu di sini..." required>
@@ -171,6 +172,7 @@
             <textarea id="message" name="message" rows="4" placeholder="Mau ngobrolin proyek, kolaborasi, atau sekadar say hi?" required></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+          <p id="konfirmasi" class="konfirmasi-pesan"></p>
         </form>
       </div>
     </section>
@@ -183,5 +185,6 @@
     </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

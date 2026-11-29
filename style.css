@@ -1,5 +1,5 @@
 /* =========================================
-   1. RESET & TYPOGRAPHY (Google Fonts)
+1. RESET & TYPOGRAPHY (Google Fonts)
    ========================================= */
 * {
   margin: 0;
@@ -46,7 +46,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-   2. NAVIGASI (Flexbox Horizontal)
+2. NAVIGASI (Flexbox Horizontal)
    ========================================= */
 .navbar {
   background-color: rgba(255, 255, 255, 0.92);
@@ -62,6 +62,7 @@ h1, h2, h3, .logo {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
 }
 
 .logo {
@@ -97,8 +98,27 @@ h1, h2, h3, .logo {
   color: #db2777;
 }
 
+.btn-theme {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 2px solid #f472b6;
+  background-color: #fff0f6;
+  color: #be185d;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-theme:hover {
+  background-color: #ec4899;
+  border-color: #ec4899;
+  color: #ffffff;
+}
+
 /* =========================================
-   3. HERO SECTION + FOTO PROFIL
+3. HERO SECTION + FOTO PROFIL
    ========================================= */
 .hero {
   background: linear-gradient(135deg, #fff0f6 0%, #ffe3ec 55%, #ffd6e7 100%);
@@ -184,7 +204,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-   4. BUTTONS & HOVER EFFECTS
+4. BUTTONS & HOVER EFFECTS
    ========================================= */
 .btn {
   display: inline-block;
@@ -236,7 +256,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-   5. ABOUT SECTION
+5. ABOUT SECTION
    ========================================= */
 .about-card {
   background-color: #ffffff;
@@ -254,7 +274,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-   6. SKILLS SECTION (Box Model & Tabel)
+6. SKILLS SECTION (Box Model & Tabel)
    ========================================= */
 .skills-grid {
   display: grid;
@@ -320,7 +340,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-   7. PROJECTS SECTION (CSS Grid & Hover)
+7. PROJECTS SECTION (CSS Grid & Hover)
    ========================================= */
 .projects-grid {
   display: grid;
@@ -370,7 +390,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-   8. CONTACT FORM
+8. CONTACT FORM & KONFIRMASI
    ========================================= */
 .contact-form {
   max-width: 580px;
@@ -414,8 +434,151 @@ h1, h2, h3, .logo {
   box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.14);
 }
 
+.konfirmasi-pesan {
+  margin-top: 16px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #be185d;
+  background-color: #fce7f3;
+  border-radius: 12px;
+}
+
+.konfirmasi-pesan:empty {
+  display: none;
+}
+
+.konfirmasi-pesan:not(:empty) {
+  padding: 12px 16px;
+  border: 1.5px solid #f472b6;
+}
+
 /* =========================================
-   9. FOOTER
+9. DARK MODE (body.dark)
+   ========================================= */
+body.dark {
+  background-color: #160d12;
+  color: #fce7f3;
+}
+
+body.dark .navbar {
+  background-color: rgba(31, 16, 25, 0.94);
+  border-bottom-color: #501b36;
+}
+
+body.dark .logo {
+  color: #f9a8d4;
+}
+
+body.dark .nav-links a {
+  color: #fbcfe8;
+}
+
+body.dark .nav-links a:hover {
+  background-color: #3b1529;
+  color: #f472b6;
+}
+
+body.dark .btn-theme {
+  background-color: #3b1529;
+  border-color: #db2777;
+  color: #fbcfe8;
+}
+
+body.dark .hero {
+  background: linear-gradient(135deg, #24101b 0%, #361327 55%, #471632 100%);
+  border-bottom-color: #831843;
+}
+
+body.dark .hero .subtitle {
+  background-color: #3b1529;
+  color: #f9a8d4;
+  box-shadow: none;
+}
+
+body.dark .hero h1 {
+  color: #ffffff;
+}
+
+body.dark .hero .tagline {
+  color: #fbcfe8;
+}
+
+body.dark .btn-soft {
+  background-color: #2a1220;
+  color: #f9a8d4;
+  border-color: #9d174d;
+}
+
+body.dark .section-title {
+  color: #f9a8d4;
+}
+
+body.dark .bg-pink-soft {
+  background-color: #1f1019;
+}
+
+body.dark .about-card,
+body.dark .skill-card,
+body.dark .project-card,
+body.dark .contact-form,
+body.dark .table-wrapper {
+  background-color: #24111c;
+  border-color: #501b36;
+}
+
+body.dark .about-card p,
+body.dark .skill-card p,
+body.dark .project-card p {
+  color: #f3d5e5;
+}
+
+body.dark .skill-card h3,
+body.dark .project-card h3,
+body.dark .form-group label {
+  color: #f9a8d4;
+}
+
+body.dark .tag {
+  background-color: #3b1529;
+  color: #f9a8d4;
+}
+
+body.dark .btn-outline {
+  background-color: #2e1424;
+  border-color: #db2777;
+  color: #f9a8d4;
+}
+
+body.dark .skill-table th {
+  background-color: #9d174d;
+  color: #ffffff;
+}
+
+body.dark .skill-table td {
+  border-bottom-color: #3b1529;
+  color: #fce7f3;
+}
+
+body.dark .form-group input,
+body.dark .form-group textarea {
+  background-color: #190b13;
+  border-color: #6b2147;
+  color: #ffffff;
+}
+
+body.dark .konfirmasi-pesan {
+  background-color: #3b1529;
+  color: #fbcfe8;
+  border-color: #ec4899;
+}
+
+body.dark .footer {
+  background-color: #0e070b;
+  color: #f9a8d4;
+}
+
+/* =========================================
+10. FOOTER
    ========================================= */
 .footer {
   background-color: #831843;
@@ -426,7 +589,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-   10. RESPONSIVE DESIGN (Mobile <= 768px)
+11. RESPONSIVE DESIGN (Mobile <= 768px)
    ========================================= */
 @media (max-width: 768px) {
   .nav-container {
