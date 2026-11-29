@@ -1,105 +1,187 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Pribadi - Nama Kamu</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Najwa Ayu Mecca</title>
+  <!-- Google Fonts: Quicksand & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav>
-            <ul>
-                <li><a href="#hero">Beranda</a></li>
-                <li><a href="#about">Tentang Saya</a></li>
-                <li><a href="#skills">Keahlian</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- Header & Navigasi -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">najwa<span>.portofolio</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Proyek</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        
-        <section id="hero">
-            <h1>Halo, Saya Najwa Ayu Mecca</h1>
-            <p>Web Developer Pemula</p>
+  <main>
+    <!-- Hero Section dengan Foto Profil -->
+    <section id="hero" class="hero">
+      <div class="container hero-wrapper">
+        <div class="hero-avatar-box">
+          <img src="foto-profil.jpeg" alt="Foto Profil Najwa Ayu Mecca" class="hero-avatar">
+          <span class="avatar-badge">hello!</span>
+        </div>
 
-            <img src="foto-profil.jpeg" alt="Foto Profil Najwa Ayu Mecca" width="200px" height="200px">
+        <div class="hero-content">
+          <p class="subtitle">haiii, selamat datang di portofolio punya najwa!</p>
+          <h1>Najwa Ayu Mecca</h1>
+          <p class="tagline">Mahasiswa Sistem Informasi UIN Jakarta • Pengen punya es krim mixue setruk</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Intip Proyekku</a>
+            <a href="#contact" class="btn btn-soft">Sapa Aku</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        </section>
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Tentang Aku</h2>
+        <div class="about-card">
+          <p>
+            Halo aku Najwa, aku biasanya dipanggil Juwa atau Eka. Aku mahasiswa Sistem Informasi angkatan 2026 di Fakultas Sains dan Teknologi, UIN Jakarta.
+            Untuk alasannya kenapa aku pilih prodi SI adalah privasi, untuk kenapa aku kuliah di UIN juga privasi. Sekian.
+          </p>
+        </div>
+      </div>
+    </section>
 
-        <hr>
+    <!-- Skills Section (Kartu Skill & Tabel Skill dari Tugas Sebelumnya) -->
+    <section id="skills" class="section bg-pink-soft">
+      <div class="container">
+        <h2 class="section-title">Keahlian</h2>
 
-        <section id="about">
-            <h2>Tentang Saya</h2>
-            <p>
-                Saya adalah seorang mahasiswi yang sedang mendalami pengembangan web. 
-                Motivasi saya belajar pemrograman adalah untuk menciptakan solusi digital yang bermanfaat 
-                dan membangun aplikasi web yang interaktif dari nol.
-            </p>
-        </section>
-        <hr>
+        <!-- Kartu Skill -->
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Main Roblox</h3>
+            <p>Aku jago main di map parkour, terutama Tower of Hell, aku juga suka main Bloxburg, bangun bangun rumah gitu.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Masak</h3>
+            <p>Aku bisa masak mi instan.</p>
+          </div>
+          <div class="skill-card">
+            <h3>Pilih-pilih jajanan</h3>
+            <p>Kalo pengen rekomendasi jajanan di pindor, fm, fc, dll aku jagonya.</p>
+          </div>
+        </div>
 
-        <section id="skills">
-            <h2>Daftar Keahlian (Skills)</h2>
-            <table border="1" cellpadding="8" cellspacing="0">
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>Nama Skill</th>
-                        <th>Tingkat Kemahiran</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>HTML</td>
-                        <td>Basic</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>CSS</td>
-                        <td>Basic</td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>Git & GitHub</td>
-                        <td>Basic</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-        <hr>
+        <!-- Tabel Skill (Ketentuan Tugas Sebelumnya) -->
+        <div class="table-wrapper">
+          <table class="skill-table">
+            <thead>
+              <tr>
+                <th>Kategori</th>
+                <th>Teknologi / Tools</th>
+                <th>Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Frontend</td>
+                <td>HTML, CSS</td>
+                <td>Dasar</td>
+              </tr>
+              <tr>
+                <td>Bahasa Pemrograman</td>
+                <td>Java, Python</td>
+                <td>Dasar</td>
+              </tr>
+              <tr>
+                <td>Desain</td>
+                <td>Canva & Figma</td>
+                <td>Mahir (InsyaAllah)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
-        <section id="contact">
-            <h2>Hubungi Saya</h2>
-            <form action="#" method="POST">
-                <div>
-                    <label for="nama">Nama:</label><br>
-                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
-                </div>
-                <br>
-                <div>
-                    <label for="email">Email:</label><br>
-                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
-                </div>
-                <br>
-                <div>
-                    <label for="pesan">Pesan:</label><br>
-                    <textarea id="pesan" name="pesan" rows="4" cols="30" placeholder="Tulis pesan Anda di sini..." required></textarea>
-                </div>
-                <br>
-                <button type="submit">Kirim Pesan</button>
-            </form>
-        </section>
+    <!-- Projects Section (Minimal 3 Kartu Proyek) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projek</h2>
+        <div class="projects-grid">
 
-    </main>
-    <hr>
+          <article class="project-card">
+            <div class="project-body">
+              <span class="tag">Cyber & Web</span>
+              <h3>P5 (Profil Pelajar Pancasila)</h3>
+              <p>Banyak sih projeknya, aku lupa.</p>
+            </div>
+            <a href="https://github.com" target="_blank" class="btn btn-outline">Lihat Proyek</a>
+          </article>
 
-    <footer>
-        <p>&copy; 2026 Najwa Ayu Mecca. Dibuat untuk tugas portofolio.</p>
-    </footer>
+          <article class="project-card">
+            <div class="project-body">
+              <span class="tag">Frontend</span>
+              <h3>Portofolio HITLAB</h3>
+              <p>Itulah pokoknya.</p>
+            </div>
+            <a href="https://github.com" target="_blank" class="btn btn-outline">Lihat Kode</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-body">
+              <span class="tag">Creative</span>
+              <h3>Kitok — Pop-Up Budaya Betawi</h3>
+              <p>Pokoknya pernah buat projek ini.</p>
+            </div>
+            <a href="https://github.com" target="_blank" class="btn btn-outline">Lihat Karya</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (Form dengan atribut required) -->
+    <section id="contact" class="section bg-pink-soft">
+      <div class="container">
+        <h2 class="section-title">Kirim Pesan</h2>
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Nama Kamu</label>
+            <input type="text" id="name" name="name" placeholder="Tulis nama kamu di sini..." required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Kamu</label>
+            <input type="email" id="email" name="email" placeholder="kamu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="4" placeholder="Mau ngobrolin proyek, kolaborasi, atau sekadar say hi?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>dibuat dengan penuh semangat & warna pink oleh Najwa Ayu Mecca • HITLAB 26.2</p>
+    </div>
+  </footer>
 
 </body>
 </html>
- 
