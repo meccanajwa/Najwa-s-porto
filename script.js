@@ -44,7 +44,7 @@ const tampilkanDataAPI = async () => {
   const apiError = document.querySelector("#api-error");
 
   try {
-    const response = await fetch("https://jsonplaceholder.typicode.com/users");
+    const response = await fetch("https://jsonplaceholder.typicode.com/user");
 
     if (!response.ok) {
       throw new Error("Gagal mengambil data dari server");
