@@ -39,7 +39,6 @@ navLinks.forEach((link) => {
   });
 });
 
-// Materi Baru: Fetch API & Display Data
 const tampilkanDataAPI = async () => {
   const apiContainer = document.querySelector("#api-container");
   const apiError = document.querySelector("#api-error");

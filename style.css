@@ -1,6 +1,3 @@
-/* =========================================
-1. RESET & TYPOGRAPHY (Google Fonts)
-   ========================================= */
 * {
   margin: 0;
   padding: 0;
@@ -45,9 +42,6 @@ h1, h2, h3, .logo {
   margin-bottom: 42px;
 }
 
-/* =========================================
-2. NAVIGASI (Flexbox Horizontal)
-   ========================================= */
 .navbar {
   background-color: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
@@ -117,9 +111,6 @@ h1, h2, h3, .logo {
   color: #ffffff;
 }
 
-/* =========================================
-3. HERO SECTION + FOTO PROFIL
-   ========================================= */
 .hero {
   background: linear-gradient(135deg, #fff0f6 0%, #ffe3ec 55%, #ffd6e7 100%);
   padding: 84px 0;
@@ -203,9 +194,6 @@ h1, h2, h3, .logo {
   flex-wrap: wrap;
 }
 
-/* =========================================
-4. BUTTONS & HOVER EFFECTS
-   ========================================= */
 .btn {
   display: inline-block;
   padding: 11px 22px;
@@ -255,9 +243,6 @@ h1, h2, h3, .logo {
   transform: translateY(-2px);
 }
 
-/* =========================================
-5. ABOUT SECTION
-   ========================================= */
 .about-card {
   background-color: #ffffff;
   padding: 34px;
@@ -273,9 +258,6 @@ h1, h2, h3, .logo {
   color: #5c3244;
 }
 
-/* =========================================
-6. SKILLS SECTION (Box Model & Tabel)
-   ========================================= */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -339,9 +321,6 @@ h1, h2, h3, .logo {
   background-color: #fff5f9;
 }
 
-/* =========================================
-7. PROJECTS SECTION (CSS Grid & Hover)
-   ========================================= */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -389,9 +368,6 @@ h1, h2, h3, .logo {
   margin-bottom: 22px;
 }
 
-/* =========================================
-8. WEB API SECTION (Kartu Dinamis)
-   ========================================= */
 .api-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -439,9 +415,6 @@ h1, h2, h3, .logo {
   display: none;
 }
 
-/* =========================================
-9. CONTACT FORM & KONFIRMASI
-   ========================================= */
 .contact-form {
   max-width: 580px;
   margin: 0 auto;
@@ -502,9 +475,6 @@ h1, h2, h3, .logo {
   border: 1.5px solid #f472b6;
 }
 
-/* =========================================
-10. DARK MODE (body.dark)
-   ========================================= */
 body.dark {
   background-color: #160d12;
   color: #fce7f3;
@@ -631,9 +601,6 @@ body.dark .footer {
   color: #f9a8d4;
 }
 
-/* =========================================
-11. FOOTER
-   ========================================= */
 .footer {
   background-color: #831843;
   color: #fbcfe8;
@@ -642,9 +609,6 @@ body.dark .footer {
   font-size: 0.9rem;
 }
 
-/* =========================================
-12. RESPONSIVE DESIGN (Mobile <= 768px)
-   ========================================= */
 @media (max-width: 768px) {
   .nav-container {
     flex-direction: column;
