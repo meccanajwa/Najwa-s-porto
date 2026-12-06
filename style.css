@@ -390,7 +390,57 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-8. CONTACT FORM & KONFIRMASI
+8. WEB API SECTION (Kartu Dinamis)
+   ========================================= */
+.api-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.api-card {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 22px;
+  border: 2px solid #fbcfe8;
+  box-shadow: 0 8px 18px rgba(244, 114, 182, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.api-card:hover {
+  transform: translateY(-6px);
+  border-color: #ec4899;
+  box-shadow: 0 14px 26px rgba(236, 72, 153, 0.16);
+}
+
+.api-card h3 {
+  font-size: 1.15rem;
+  color: #be185d;
+  margin-bottom: 8px;
+}
+
+.api-card p {
+  font-size: 0.9rem;
+  color: #6b3a4e;
+  margin-bottom: 4px;
+}
+
+.api-error {
+  text-align: center;
+  font-weight: 600;
+  color: #be185d;
+  background-color: #fce7f3;
+  border: 1.5px solid #f472b6;
+  border-radius: 14px;
+  padding: 14px 20px;
+}
+
+.api-error:empty {
+  display: none;
+}
+
+/* =========================================
+9. CONTACT FORM & KONFIRMASI
    ========================================= */
 .contact-form {
   max-width: 580px;
@@ -453,7 +503,7 @@ h1, h2, h3, .logo {
 }
 
 /* =========================================
-9. DARK MODE (body.dark)
+10. DARK MODE (body.dark)
    ========================================= */
 body.dark {
   background-color: #160d12;
@@ -520,6 +570,7 @@ body.dark .bg-pink-soft {
 body.dark .about-card,
 body.dark .skill-card,
 body.dark .project-card,
+body.dark .api-card,
 body.dark .contact-form,
 body.dark .table-wrapper {
   background-color: #24111c;
@@ -528,12 +579,14 @@ body.dark .table-wrapper {
 
 body.dark .about-card p,
 body.dark .skill-card p,
-body.dark .project-card p {
+body.dark .project-card p,
+body.dark .api-card p {
   color: #f3d5e5;
 }
 
 body.dark .skill-card h3,
 body.dark .project-card h3,
+body.dark .api-card h3,
 body.dark .form-group label {
   color: #f9a8d4;
 }
@@ -566,7 +619,8 @@ body.dark .form-group textarea {
   color: #ffffff;
 }
 
-body.dark .konfirmasi-pesan {
+body.dark .konfirmasi-pesan,
+body.dark .api-error {
   background-color: #3b1529;
   color: #fbcfe8;
   border-color: #ec4899;
@@ -578,7 +632,7 @@ body.dark .footer {
 }
 
 /* =========================================
-10. FOOTER
+11. FOOTER
    ========================================= */
 .footer {
   background-color: #831843;
@@ -589,7 +643,7 @@ body.dark .footer {
 }
 
 /* =========================================
-11. RESPONSIVE DESIGN (Mobile <= 768px)
+12. RESPONSIVE DESIGN (Mobile <= 768px)
    ========================================= */
 @media (max-width: 768px) {
   .nav-container {
@@ -627,7 +681,8 @@ body.dark .footer {
   }
 
   .skills-grid,
-  .projects-grid {
+  .projects-grid,
+  .api-grid {
     grid-template-columns: 1fr;
   }
 }
